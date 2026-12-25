@@ -1,6 +1,20 @@
-# Dataspatium sample models
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+    <img src="docs/images/banner-light.svg" width="100%" alt="IFC-Examples. Openly licensed IFC models just as they were published. Sample models for the browser app Dataspatium.">
+  </picture>
+</p>
 
-**Repositories about IFC:** [Dataregium](https://github.com/marwiss/Dataregium) · [Dataspatium](https://github.com/marwiss/Dataspatium) · [IFC-3Way-Merge](https://github.com/marwiss/IFC-3Way-Merge) · [IFC-DB](https://github.com/marwiss/IFC-DB) · **IFC-Examples** · [IFC-Model-Ops](https://github.com/marwiss/IFC-Model-Ops) · [IFC-Schema-Viewer](https://github.com/marwiss/IFC-Schema-Viewer)
+<p align="center">
+  More repositories about IFC:<br>
+  <a href="https://github.com/marwiss/Dataregium"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/dataregium-dark.svg"><img src="docs/images/repos/dataregium-light.svg" height="36" alt="Dataregium"></picture></a>
+  <a href="https://github.com/marwiss/Dataspatium"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/dataspatium-dark.svg"><img src="docs/images/repos/dataspatium-light.svg" height="36" alt="Dataspatium"></picture></a>
+  <a href="https://github.com/marwiss/IFC-3Way-Merge"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-3way-merge-dark.svg"><img src="docs/images/repos/ifc-3way-merge-light.svg" height="36" alt="IFC-3Way-Merge"></picture></a>
+  <a href="https://github.com/marwiss/IFC-DB"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-db-dark.svg"><img src="docs/images/repos/ifc-db-light.svg" height="36" alt="IFC-DB"></picture></a><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-examples-dark.svg"><img src="docs/images/repos/ifc-examples-light.svg" height="36" alt="IFC-Examples"></picture>
+  <a href="https://github.com/marwiss/IFC-Model-Ops"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-model-ops-dark.svg"><img src="docs/images/repos/ifc-model-ops-light.svg" height="36" alt="IFC-Model-Ops"></picture></a>
+  <a href="https://github.com/marwiss/IFC-Schema-Viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-schema-viewer-dark.svg"><img src="docs/images/repos/ifc-schema-viewer-light.svg" height="36" alt="IFC-Schema-Viewer"></picture></a>
+</p>
 
 A mirror of openly licensed IFC models that the browser app [Dataspatium](https://github.com/marwiss/Dataspatium) offers as
 sample models. These models cannot be fetched by a browser straight from where they are published. The source sites either
