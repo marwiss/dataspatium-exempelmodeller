@@ -1,5 +1,7 @@
 # Dataspatium sample models
 
+**Repositories about IFC:** [Dataregium](https://github.com/marwiss/Dataregium) · [Dataspatium](https://github.com/marwiss/Dataspatium) · [IFC-3Way-Merge](https://github.com/marwiss/IFC-3Way-Merge) · [IFC-DB](https://github.com/marwiss/IFC-DB) · **IFC-Examples** · [IFC-Model-Ops](https://github.com/marwiss/IFC-Model-Ops) · [IFC-Schema-Viewer](https://github.com/marwiss/IFC-Schema-Viewer)
+
 A mirror of openly licensed IFC models that the browser app [Dataspatium](https://github.com/marwiss/Dataspatium) offers as
 sample models. These models cannot be fetched by a browser straight from where they are published. The source sites either
 send no CORS header or publish the models only inside large zip archives.
