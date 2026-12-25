@@ -17,7 +17,7 @@
 </p>
 
 A mirror of openly licensed IFC models that the browser app [Dataspatium](https://github.com/marwiss/Dataspatium) offers as
-sample models. These models cannot be fetched by a browser straight from where they are published. The source sites either
+sample models (try it at [client.opencdeserver.org](https://client.opencdeserver.org)). These models cannot be fetched by a browser straight from where they are published. The source sites either
 send no CORS header or publish the models only inside large zip archives.
 
 - **Every file is byte for byte the file its authors published.** Nothing is changed. A model packed in a zip archive at
